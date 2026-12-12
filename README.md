@@ -1,6 +1,6 @@
 # Student Grade Calculator
 
-#### Video Demo: `<URL HERE>`
+#### Video Demo: https://youtu.be/U7pp3RH6WBs
 
 #### Description:
 
